@@ -1,0 +1,31 @@
+{
+	"name": "fluent-emoji-optimized-animated-webp-80",
+	"version": "0.0.0",
+	"description": "",
+	"keywords": [
+		"emoji",
+		"fluent",
+		"animated"
+	],
+	"homepage": "https://github.com/laurentlahmy/fluent-emoji-optimized-animated-webp-80#readme",
+	"bugs": {
+		"url": "https://github.com/laurentlahmy/fluent-emoji-optimized-animated-webp-80/issues"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/laurentlahmy/fluent-emoji-optimized-animated-webp-80.git"
+	},
+	"license": "ISC",
+	"author": "Laurent LAHMY",
+	"type": "commonjs",
+	"main": "assets",
+	"directories": {
+		"test": "tests"
+	},
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"files": [
+		"assets/**/*"
+	]
+}
